@@ -1,0 +1,21 @@
+{
+    "habits": [
+        {
+            "name": "Badminton",
+            "created_date": "2026-12-08",
+            "completed_dates": []
+        },
+        {
+            "name": "Drinking Water",
+            "created_date": "2026-12-08",
+            "completed_dates": [
+                "2026-12-08"
+            ]
+        },
+        {
+            "name": "Reading book",
+            "created_date": "2026-12-08",
+            "completed_dates": []
+        }
+    ]
+}
